@@ -1,11 +1,15 @@
 import './App.css'
+import ProfileCard from './components/ProfileCard';
 
 function App() {
 
   return (
-    <h1 className="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+    <div>
+      <ProfileCard />
+      <ProfileCard />
+      <ProfileCard />
+      <ProfileCard />
+    </div>
   )
 }
 
